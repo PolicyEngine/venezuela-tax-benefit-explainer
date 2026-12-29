@@ -8,7 +8,7 @@ import NetIncomeChart, { type NetIncomeChartProps } from "./NetIncomeChart";
 import { CurrencyProvider } from "../context/CurrencyContext";
 
 // Mock recharts completely to avoid rendering issues in tests
-jest.mock("recharts", () => ({
+vi.mock("recharts", () => ({
   ComposedChart: ({ children }: any) => (
     <div data-testid="composed-chart">{children}</div>
   ),

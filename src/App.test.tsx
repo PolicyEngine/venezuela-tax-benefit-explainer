@@ -3,7 +3,7 @@ import { render, screen } from "@testing-library/react";
 import App from "./App";
 
 // Mock recharts
-jest.mock("recharts", () => ({
+vi.mock("recharts", () => ({
   ComposedChart: ({ children }: any) => (
     <div data-testid="composed-chart">{children}</div>
   ),
@@ -21,7 +21,7 @@ jest.mock("recharts", () => ({
 }));
 
 // Mock react-scrollama
-jest.mock("react-scrollama", () => ({
+vi.mock("react-scrollama", () => ({
   Scrollama: ({ children }: any) => (
     <div data-testid="scrollama">{children}</div>
   ),
