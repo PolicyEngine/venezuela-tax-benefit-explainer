@@ -8,7 +8,7 @@ import ScrollyStory, { STORY_STEPS, type StoryStep } from "./ScrollyStory";
 import { CurrencyProvider } from "../context/CurrencyContext";
 
 // Mock recharts to avoid rendering issues in tests
-jest.mock("recharts", () => ({
+vi.mock("recharts", () => ({
   ComposedChart: ({ children }: any) => (
     <div data-testid="composed-chart">{children}</div>
   ),
@@ -26,7 +26,7 @@ jest.mock("recharts", () => ({
 }));
 
 // Mock react-scrollama
-jest.mock("react-scrollama", () => ({
+vi.mock("react-scrollama", () => ({
   Scrollama: ({ children, onStepEnter }: any) => (
     <div data-testid="scrollama">{children}</div>
   ),
@@ -36,7 +36,7 @@ jest.mock("react-scrollama", () => ({
 }));
 
 // Mock IntersectionObserver for react-scrollama (just in case)
-const mockIntersectionObserver = jest.fn();
+const mockIntersectionObserver = vi.fn();
 mockIntersectionObserver.mockReturnValue({
   observe: () => null,
   unobserve: () => null,

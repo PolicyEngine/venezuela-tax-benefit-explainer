@@ -11,17 +11,19 @@ An interactive scrollytelling visualization of Venezuela's tax and benefit syste
 
 ## Development
 
+Use the latest Node.js 22.x or 24.x release, as in CI.
+
 ```bash
 # Install dependencies
 npm install
 
-# Start development server
+# Start the Vite development server
 npm start
 
-# Run tests
+# Run the Vitest suite once
 npm test
 
-# Build for production
+# Build the production site in build/
 npm run build
 ```
 
