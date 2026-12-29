@@ -23,7 +23,7 @@ npm start
 # Run the Vitest suite once
 npm test
 
-# Build the production site in build/
+# Build the production site in dist/
 npm run build
 ```
 

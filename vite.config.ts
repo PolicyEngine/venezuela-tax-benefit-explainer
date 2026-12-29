@@ -3,9 +3,6 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   plugins: [react()],
-  build: {
-    outDir: "build",
-  },
   test: {
     globals: true,
     environment: "jsdom",
